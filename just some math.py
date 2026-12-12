@@ -1,0 +1,14 @@
+def add(a,b):
+    return a+b
+
+def substract(a,b):
+    return a-b
+
+def multiply(a,b):
+    return a*b
+
+def divide(a,b):
+    if b==0:
+        print("error! division by zero")
+        return None
+    return a/b
